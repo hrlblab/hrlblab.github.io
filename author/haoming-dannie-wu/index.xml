@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Haoming (Dannie) Wu | HRLB Lab</title>
+    <link>https://hrlblab.github.io/author/haoming-dannie-wu/</link>
+      <atom:link href="https://hrlblab.github.io/author/haoming-dannie-wu/index.xml" rel="self" type="application/rss+xml" />
+    <description>Haoming (Dannie) Wu</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>hrlblab@gmail.com</copyright>
+    <image>
+      <url>https://hrlblab.github.io/author/haoming-dannie-wu/avatar_hu_8378ec995236be99.png</url>
+      <title>Haoming (Dannie) Wu</title>
+      <link>https://hrlblab.github.io/author/haoming-dannie-wu/</link>
+    </image>
+    
+  </channel>
+</rss>
